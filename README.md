@@ -62,3 +62,6 @@ real.py / results/real*.log report lbf at SEA LEVEL (wrong site): multiply by 0.
 - Extracted frames (`*.png`): made from those videos with ffmpeg. extract.py reads
   `video/r/s66.png` and `video/r/w{122,124,126,128,130,132,134,162,164,166}.png`, where the
   number is the time in seconds: `ffmpeg -ss 66 -i v.mp4 -frames:v 1 r/s66.png`
+
+## License
+MIT, see [LICENSE](LICENSE). The source videos are not included and belong to their owners.
