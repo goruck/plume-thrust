@@ -3,6 +3,8 @@
 Follow-up (2026-12-25) to https://x.com/astrorahul_/status/2136292307087290383, where Opus 5.6
 estimated a Launcher E-2 engine at 25,800 +/- 2,400 lbf from video alone.
 
+The code, analysis and this README were produced by Claude (Opus 5.6, in Claude Code), directed by goruck.
+
 ## Conclusion
 No demonstrated gain from neural nets on real footage. A full-plume net halved the plume-to-thrust
 error on simulated plumes (7.3% -> 3.5%), but was worse than plain shock matching on real telemetry.
