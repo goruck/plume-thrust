@@ -1,0 +1,6 @@
+TRUTH: 22.56 -> 24.82 klbf, climb +10.0%
+no model (assume constant)         C  9.50-> 9.50 | thrust @400mm 24.6->24.6k | climb  +0.0% | after 1-point calibration: err 4.1% | corr 0.00 | uncal err +2.9%
+textbook                           C  7.28-> 7.64 | thrust @400mm 18.8->19.7k | climb  +5.0% | after 1-point calibration: err 1.9% | corr 0.96 | uncal err -19.1%
+sim matching (post method)         C  8.16-> 8.75 | thrust @400mm 21.1->22.6k | climb  +7.3% | after 1-point calibration: err 0.9% | corr 0.99 | uncal err -8.0%
+  sim matching, view scale x0.97   C  7.78-> 8.35 | thrust @400mm 20.1->21.6k | climb  +7.4% | after 1-point calibration: err 1.0% | corr 0.99 | uncal err -12.2%
+  sim matching, view scale x1.03   C  8.58-> 9.15 | thrust @400mm 22.2->23.7k | climb  +6.7% | after 1-point calibration: err 1.2% | corr 0.99 | uncal err -3.6%

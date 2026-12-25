@@ -1,0 +1,16 @@
+== orig: simulated-test error 3.4%
+  edge t30 : strip C=9.74 (27185 lbf) | 10 raw frames C=9.35 sd 0.14 (26082 lbf) | oddness strip 0.6/0.6 frames 0.5/0.6 (1=99th pct of sims)
+  edge t50 : strip C=9.48 (26460 lbf) | 10 raw frames C=9.19 sd 0.16 (25637 lbf) | oddness strip 0.5/0.6 frames 0.4/0.6 (1=99th pct of sims)
+  edge grad: strip C=9.37 (26159 lbf) | 10 raw frames C=9.14 sd 0.17 (25498 lbf) | oddness strip 0.5/1.0 frames 0.5/1.1 (1=99th pct of sims)
+== hard: simulated-test error 3.6%
+  edge t30 : strip C=9.77 (27273 lbf) | 10 raw frames C=9.74 sd 0.34 (27185 lbf) | oddness strip 0.9/0.6 frames 0.8/0.5 (1=99th pct of sims)
+  edge t50 : strip C=9.61 (26831 lbf) | 10 raw frames C=9.62 sd 0.31 (26849 lbf) | oddness strip 0.8/0.6 frames 0.7/0.5 (1=99th pct of sims)
+  edge grad: strip C=9.45 (26384 lbf) | 10 raw frames C=9.63 sd 0.30 (26866 lbf) | oddness strip 0.8/0.7 frames 0.8/0.7 (1=99th pct of sims)
+== hard outline x<6: simulated-test error 5.5%
+  edge t30 : strip C=9.62 (26853 lbf) | 10 raw frames C=9.74 sd 0.05 (27178 lbf) | oddness strip 0.4/0.6 frames 0.4/0.4 (1=99th pct of sims)
+  edge t50 : strip C=9.58 (26737 lbf) | 10 raw frames C=9.75 sd 0.06 (27199 lbf) | oddness strip 0.4/0.3 frames 0.4/0.4 (1=99th pct of sims)
+  edge grad: strip C=9.45 (26386 lbf) | 10 raw frames C=9.65 sd 0.19 (26942 lbf) | oddness strip 0.7/3.0 frames 0.8/1.7 (1=99th pct of sims)
+== hard glow only: simulated-test error 3.7%
+  edge t30 : strip C=9.06 (25286 lbf) | 10 raw frames C=9.20 sd 0.16 (25668 lbf) | oddness strip 0.5/0.3 frames 0.5/0.3 (1=99th pct of sims)
+  edge t50 : strip C=9.06 (25286 lbf) | 10 raw frames C=9.20 sd 0.16 (25668 lbf) | oddness strip 0.5/0.3 frames 0.5/0.3 (1=99th pct of sims)
+  edge grad: strip C=9.06 (25286 lbf) | 10 raw frames C=9.20 sd 0.16 (25668 lbf) | oddness strip 0.5/0.3 frames 0.5/0.3 (1=99th pct of sims)

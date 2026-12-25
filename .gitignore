@@ -1,0 +1,7 @@
+# large or third-party files: see "Files not in git" in README.md
+*.pt
+*.mp4
+*.png
+launcher/fr/
+launcher/t.json
+__pycache__/

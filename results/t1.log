@@ -1,0 +1,3 @@
+mode fixed
+  absolute thrust err 68%: single frame 7.5  average all frames 7.6  GRU 7.3
+  time-variation err 68%: per-frame 0.99  moving average 0.34  GRU 0.57

@@ -1,0 +1,4 @@
+full-plume net (hardened) s1 t30   C  7.58-> 8.14 | thrust @400mm 19.6->21.0k | climb  +7.4% | after 1-point calibration: err 1.6% | corr 0.92 | uncal err -14.2%
+full-plume net (hardened) s1 t50   C  7.53-> 8.15 | thrust @400mm 19.5->21.1k | climb  +8.2% | after 1-point calibration: err 1.4% | corr 0.91 | uncal err -14.4%
+hardened, no glow (outline x<6) s1 t30 C  8.22-> 8.75 | thrust @400mm 21.2->22.6k | climb  +6.4% | after 1-point calibration: err 2.2% | corr 0.93 | uncal err -7.3%
+hardened, no glow (outline x<6) s1 t50 C  8.17-> 8.80 | thrust @400mm 21.1->22.7k | climb  +7.8% | after 1-point calibration: err 1.5% | corr 0.96 | uncal err -7.1%
